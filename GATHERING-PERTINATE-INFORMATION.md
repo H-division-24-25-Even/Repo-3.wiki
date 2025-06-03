@@ -11,9 +11,9 @@ A well-organized parking system reduces on-road congestion by directing vehicles
 <!--StartFragment-->
 Sl No. | Names | Reference Link | Components
 -- | -- | -- | --
-01. | Rakshita | https://youtube.com/shorts/KB_x4m4jIpM?si=7TFJloDi_9bwro7C | Components involved are servo motor
-02. | Sakshi | https://youtu.be/gzJLY55oEhs?si=zFa1xkmz3WQVf7hv | Components involved are connection with arduino
-03. | Sheetal |  
+01. | Aman | https://youtu.be/gobelp_UHLg?si=Q1bCzAKL5YoJBvwm | Components involved are connection with  Arduino
+02. | Shivamani |  | Components involved are connection with arduino
+03. | Nagaveni |  |
 
 <br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
