@@ -3,4 +3,5 @@ DEFINATION FOR CAR PARKING SYSTEM
 
 PURPOSE FOR CAR PARKING SYSTEM
 
- It helps control the entry and exit of vehicles, providing a smooth flow of traffic within the parking facility. It also reduces the time drivers spend searching for parking spots, improving convenience and overall user experience. a car parking system aims to create a safer, more efficient, and user-friendly environment for both drivers and parking facility managers.
+The primary purpose of a car parking system is to utilize available space in the most efficient manner possible.It helps control the entry and exit of vehicles, providing a smooth flow of traffic within the parking facility. It also reduces the time drivers spend searching for parking spots, improving convenience and overall user experience. a car parking system aims to create a safer, more efficient, and user-friendly environment for both drivers and parking facility managers.Additionally, a well-designed car parking system enhances security by monitoring parked cars and preventing theft or damage.
+A well-organized parking system reduces on-road congestion by directing vehicles quickly into available parking slots.
