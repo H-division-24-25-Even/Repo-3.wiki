@@ -3,7 +3,7 @@
 Name | Roll No. | USN NO. | E-Mail
 -- | -- | -- | --
 Shivamani Bhavi| 863 | 01FE24BME099 | 01fe24bme099@kletech.ac.in
-AMAN| 811 | 01FE24BME082 | 01fe24bme082@kletech.ac.in
+Aman goudar| 839 | 01FE24BME112 | 01fe24bme112@kletech.ac.in
 Manjunatha | 826 | 01FE24BME098 | 01fe24bme098@kletech.ac.in
 Nagaveni Tigadi | 864 | 01FE24BME131| 01fe24bme131@kletech.ac.in
 
