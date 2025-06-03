@@ -2,9 +2,9 @@
 <!--StartFragment--><div data-view-component="true" class="Layout-main" style="box-sizing: border-box; min-width: 0px; grid-column: 1;"><div id="wiki-body" class="gollum-markdown-content" style="box-sizing: border-box;"><div class="markdown-body" style="box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; line-height: 1.5; overflow-wrap: break-word;">
 Name | Roll No. | USN NO. | E-Mail
 -- | -- | -- | --
-Shivamani Bhavi| 863 | 01FE24BME099 | 01fe24bme099@kletech.ac.in
+Shivamani Bhavi| 863 | 01FE24BME | 01fe24bme099@kletech.ac.in
 Aman goudar| 839 | 01FE24BME112 | 01fe24bme112@kletech.ac.in
-Manjunatha | 826 | 01FE24BME098 | 01fe24bme098@kletech.ac.in
+Manjunatha | 826 | 01FE24BME | 01fe24bme098@kletech.ac.in
 Nagaveni Tigadi | 864 | 01FE24BME131| 01fe24bme131@kletech.ac.in
 
 
