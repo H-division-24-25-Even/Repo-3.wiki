@@ -11,7 +11,7 @@ A well-organized parking system reduces on-road congestion by directing vehicles
 <!--StartFragment-->
 Sl No. | Names | Reference Link | Components
 -- | -- | -- | --
-01. | Aman | https://youtu.be/gobelp_UHLg?si=Q1bCzAKL5YoJBvwm | Components involved are connection with  Arduino
+01. | Aman |  | Components involved are connection with  DC motor
 02. | Shivamani |  | Components involved are connection with arduino
 03. | Nagaveni |  |
 
