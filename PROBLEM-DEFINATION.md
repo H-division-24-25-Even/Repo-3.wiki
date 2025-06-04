@@ -26,3 +26,7 @@ Car parking system
 19 | How many vehicles can be lifted at one time? | 1 |   |   | yes
 
 <!--EndFragment-->
+
+
+
+Problem defination 1.1
