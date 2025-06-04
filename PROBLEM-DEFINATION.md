@@ -1,8 +1,7 @@
 3.1 NEED STATEMENT
 
 Car parking system 
-<html>
-<body>
+
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
@@ -27,5 +26,3 @@ Car parking system
 19 | How many vehicles can be lifted at one time? | 1 |   |   | yes
 
 <!--EndFragment-->
-</body>
-</html>
