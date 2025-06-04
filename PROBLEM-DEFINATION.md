@@ -2,7 +2,7 @@
 
 Car parking system 
 
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | Should the system be automatic or semi-automatic? | Automatic | yes |   |  
