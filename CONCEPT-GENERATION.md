@@ -5,9 +5,9 @@
 <!--StartFragment-->
 Functions from User Perspective | Functions from Designer Perspective
 -- | --
- | 
-Greeting the visitor with a voice message | Perform Namaste gesture
-Indication of process start and completion | Perform voice greeting
+What happens when a vehicle stops on the  | it move upwards
+How should be the optimization ? | space optimisation
+How is the vehicle parking system ? | Enhanced
 
 <!--EndFragment-->
 </body>
