@@ -46,10 +46,3 @@ THE MACHINE SHOULD HAVE  ONLY FOUR PARKING SLOT & ONLY ONE CAR CAN PARK AT ONE S
 
 
 
-
-
-<!--EndFragment-->
-</body>
-</html>
-
-
