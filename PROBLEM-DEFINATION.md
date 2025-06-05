@@ -24,9 +24,6 @@ Car parking system
 Problem defination 1.1
 DESIGN INTELIGENT AUTOAMTED PARKING   SYSTEM WITH PULLEY MECHNAISM WHICH TAKE MINIMUM TIME TO PARK LESS ENERGY CONSUMPTION , LESS UNUTILISED PARKING SLOTS , LESS PARKING AREA , LESS OPERTAIONAL COST .
 
-01. | less unutilised parking slots
-02. | less parking area
-03. | less operation cost
 
 
 
