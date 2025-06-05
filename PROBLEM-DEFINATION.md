@@ -37,6 +37,19 @@ Sl No. | Objective
 </html>
 
 
+PROBLEM DEFINATION 1.2
 
+<
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+THE MACHINE SHOULD HAVE  ONLY FOUR PARKING SLOT & ONLY ONE CAR CAN PARK AT ONE SLOT  , VECHILE WHICH ARE LESS THAN 1500  KG CAN BE PARKED ,  VECHILE SHOULD LESS THAMN 5 M LENGTH & THE DIMESION OF THE SYSTEM IS 30 * 10 M & AVERAGE WEIGHT OF SYSTEM IS 5 TON
+--
+
+
+
+
+
+<!--EndFragment-->
+</body>
+</html>
 
 
