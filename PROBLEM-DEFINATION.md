@@ -25,7 +25,19 @@ Problem defination 1.1
 DESIGN INTELIGENT AUTOAMTED PARKING   SYSTEM WITH PULLEY MECHNAISM WHICH TAKE MINIMUM TIME TO PARK LESS ENERGY CONSUMPTION , LESS UNUTILISED PARKING SLOTS , LESS PARKING AREA , LESS OPERTAIONAL COST .
 
 
+<html>
+<body>
+<!--StartFragment-->
+Sl No. | Objective
+-- | --
+01. | Less parking area 
+02. | less operational cost
+03. | Less unutilised parking slots
 
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 
