@@ -1,4 +1,4 @@
- Embodied Energy Summary Table
+ Embodied Energy 
 
 | Sl. No. | Part Name | Material        | Qty | Est. Unit Weight (kg) | Total Weight (kg) | MJ/kg | Total Embodied Energy (MJ) |
 |---------|-----------|------------------|-----|------------------------|--------------------|--------|-----------------------------|
